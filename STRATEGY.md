@@ -82,3 +82,4 @@ by flushing the pending word after the scan loop. Inputs with no lowercase
 letters produce an empty output file. The output file mirrors the input
 name with its extension swapped to the output extension, and the output
 directory is created if needed.
+# validation
